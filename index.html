@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="screen">
+    <section class="card" id="card">
+      <h1 class="title">Weather App</h1>
+
+      <form class="search" id="search-form">
+        <input
+          type="text"
+          id="city-input"
+          class="search__input"
+          placeholder="Enter city"
+          aria-label="City"
+          autocomplete="off"
+        >
+        <button type="submit" class="btn" id="search-btn">Get Weather</button>
+      </form>
+
+      <div class="weather" id="weather" aria-live="polite">
+        <div class="weather__city" id="weather-city">—</div>
+        <div class="weather__main">
+          <img class="weather__icon" id="weather-icon" src="" alt="" hidden>
+          <div class="weather__temp" id="weather-temp">Loading...</div>
+        </div>
+        <div class="weather__desc" id="weather-desc">—</div>
+        <div class="weather__details" id="weather-details">
+          <span id="weather-humidity"></span>
+          <span id="weather-wind"></span>
+        </div>
+      </div>
+
+      <p class="error" id="error" hidden>City not found. Please try again.</p>
+
+      <p class="footer">Weather API: openweathermap.org</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
